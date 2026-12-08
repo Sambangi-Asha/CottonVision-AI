@@ -1,0 +1,9 @@
+ultralytics==8.3.156
+torch==2.7.1
+torchvision==0.22.1
+streamlit==1.68.0
+pandas==2.3.0
+matplotlib==3.10.3
+pillow==11.2.1
+numpy==2.3.0
+graphviz==0.21

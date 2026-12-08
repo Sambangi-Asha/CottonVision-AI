@@ -1,0 +1,61 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# IDE configuration
+.idea/
+.vscode/
+
+# Model weights and checkpoints
+model/
+*.pt
+*.pth
+*.onnx
+*.pkl
+*.joblib
+*.safetensors
+
+# Private datasets
+data/
+dataset/
+datasets/
+
+# Local test images
+images/
+results/test_prediction.jpg
+
+# Original local inference script
+src/original_predict.py
+
+# Training artifacts
+runs/
+wandb/
+verification/
+
+# Credentials and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Temporary files and logs
+*.log
+*.tmp
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
